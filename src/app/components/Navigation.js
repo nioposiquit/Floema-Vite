@@ -13,6 +13,7 @@ export default class Navigation extends Component {
       elements: {
         items: '.navigation__list__item',
         links: '.navigation__list__link',
+        button: '.navigation__list__button',
       },
     });
 
@@ -23,6 +24,12 @@ export default class Navigation extends Component {
     });
 
     this.onChange(template);
+    this.addEventListeners();
+
+    const theme = window.localStorage.getItem('theme');
+    if (theme === 'dark') {
+      document.documentElement.classList.add('dark-mode');
+    }
   }
 
   onChange(template) {
@@ -41,5 +48,19 @@ export default class Navigation extends Component {
       GSAP.set(this.elements.items[0], { autoAlpha: 0 });
       GSAP.set(this.elements.items[1], { autoAlpha: 1 });
     }
+  }
+
+  onToggleTheme() {
+    document.documentElement.classList.toggle('dark-mode');
+
+    if (document.documentElement.classList.contains('dark-mode')) {
+      window.localStorage.setItem('theme', 'dark');
+    } else {
+      window.localStorage.setItem('theme', 'light');
+    }
+  }
+
+  addEventListeners() {
+    this.elements.button.addEventListener('click', this.onToggleTheme);
   }
 }

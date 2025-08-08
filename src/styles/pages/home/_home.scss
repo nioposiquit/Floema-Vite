@@ -26,8 +26,8 @@
   &:before {
     background: linear-gradient(
       to bottom,
-      colors(contessa) 15%,
-      rgba(colors(contessa), 0) 100%
+      var(--color-contessa) 15%,
+      transparent 100%
     );
     top: 0;
   }
@@ -35,8 +35,8 @@
   &:after {
     background: linear-gradient(
       to top,
-      colors(contessa) 15%,
-      rgba(colors(contessa), 0) 100%
+      var(--color-contessa) 15%,
+      transparent 100%
     );
     bottom: 0;
   }

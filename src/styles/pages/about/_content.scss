@@ -111,7 +111,7 @@
   a {
     @extend %link;
 
-    color: colors(white);
+    color: var(--color-white);
 
     &:after {
       bottom: 0.3rem;

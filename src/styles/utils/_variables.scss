@@ -1,11 +1,3 @@
-$_colors: (
-  bright-gray: #37384c,
-  cadet-blue: #b2b8c3,
-  contessa: #c97164,
-  quicksand: #bc978c,
-  quarter-spanish-white: #f9f1e7,
-);
-
 // You can get them with font(FONT)
 $_fonts: (
   george-x: 'George X',
@@ -39,7 +31,6 @@ $breakpoints: (
 
 @forward './functions' with (
   $_z-indexes: $_z-indexes,
-  $_colors: $_colors,
   $_fonts: $_fonts,
   $_constants: $_constants,
   $_easings: $_easings

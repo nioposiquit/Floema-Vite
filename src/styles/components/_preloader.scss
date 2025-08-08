@@ -2,8 +2,8 @@
   @extend %center;
   @extend %cover;
 
-  background: colors(contessa);
-  color: colors(quarter-spanish-white);
+  background: var(--color-contessa);
+  color: var(--color-quarter-spanish-white);
   text-align: center;
   z-index: z('preloader');
 }

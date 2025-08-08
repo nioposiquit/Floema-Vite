@@ -6,10 +6,26 @@
 }
 
 html {
+  --color-background: #c97164;
+  --color-text: #f9f1e7;
+  --color-bright-gray: #37384c;
+  --color-cadet-blue: #b2b8c3;
+  --color-contessa: #c97164;
+  --color-quicksand: #bc978c;
+  --color-quarter-spanish-white: #f9f1e7;
+  --color-black: #000;
+  --color-white: #fff;
+  --color-gray: #050505;
+
+  &.dark-mode {
+    --color-background: #050505;
+    --color-text: #f9f1e7;
+  }
+
   @extend %cover;
 
-  background: colors(contessa);
-  color: colors(quarter-spanish-white);
+  background: var(--color-background);
+  color: var(--color-text);
   font-size: calc(100vw / 1920 * 10);
   line-height: 1;
   overflow: hidden;

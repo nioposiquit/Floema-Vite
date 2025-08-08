@@ -1,7 +1,7 @@
 .navigation {
   @extend %cover;
 
-  color: colors(quarter-spanish-white);
+  color: var(--color-quarter-spanish-white);
   pointer-events: none;
   position: fixed;
   z-index: z('navigation');
@@ -41,6 +41,13 @@
 }
 
 .navigation__list__link {
+  @extend %link--hidden;
+  @extend %title-24;
+
+  display: block;
+}
+
+.navigation__list__button {
   @extend %link--hidden;
   @extend %title-24;
 

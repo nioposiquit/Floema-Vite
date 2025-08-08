@@ -18,17 +18,6 @@ $_def-z-indexes: ();
   @return _superget('Z-Index', $key, $_z-indexes, $_def-z-indexes);
 }
 
-// COLORS
-$_colors: () !default;
-$_def-colors: (
-  black: #000,
-  white: #fff,
-);
-
-@function colors($key) {
-  @return _superget('Colors', $key, $_colors, $_def-colors);
-}
-
 // CONSTANTS
 $_constants: () !default;
 $_def-constants: ();
